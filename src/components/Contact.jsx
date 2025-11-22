@@ -15,8 +15,8 @@ const Contact = () => {
     // Template ID: You need to create an email template in EmailJS dashboard
     // Public Key: Found in Account > General
     emailjs
-      .sendForm('service_dn9p19m', 'YOUR_TEMPLATE_ID', form.current, {
-        publicKey: 'YOUR_PUBLIC_KEY',
+      .sendForm('service_dn9p19m', 'template_4qcfdtb', form.current, {
+        publicKey: '_TLSWcDCTVOFi5Zyi',
       })
       .then(
         () => {

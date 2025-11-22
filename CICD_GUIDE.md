@@ -23,7 +23,7 @@ git push -u origin main
 
 1.  进入 GitHub 仓库页面。
 2.  点击 **Settings** > **Secrets and variables** > **Actions**。
-3.  点击 **New repository secret**，添加以下三个变量：
+3.  点击 **New repository secret**，添加以下三个变量：zheg 
 
 | Name | Value (值) | 说明 |
 | :--- | :--- | :--- |
